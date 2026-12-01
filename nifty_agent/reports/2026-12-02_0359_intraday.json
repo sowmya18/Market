@@ -1,0 +1,94 @@
+{
+  "session": "intraday",
+  "global_score": 0.63,
+  "global_label": "Strongly positive",
+  "regime": {
+    "Nifty": 26150.55,
+    "Nifty 1d %": 2.12,
+    "Trend": "Sideways",
+    "SMA50": 23720.81,
+    "SMA200": 24005.19,
+    "India VIX": 16.16,
+    "Risk": "Normal volatility",
+    "size_mult": 1.0
+  },
+  "top_global": {
+    "S&P fut": 0.89,
+    "Nikkei 225": 2.32,
+    "Hang Seng": 0.92,
+    "USD/INR": -0.54,
+    "Brent crude": -3.83,
+    "Nasdaq fut": 1.64
+  },
+  "intraday_buy": [
+    "BEL",
+    "HINDUNILVR",
+    "TECHM",
+    "TCS",
+    "TRENT",
+    "ASIANPAINT",
+    "TATACONSUM",
+    "TITAN",
+    "M&M",
+    "INFY"
+  ],
+  "intraday_sell": [
+    "TATASTEEL",
+    "TMPV",
+    "HINDALCO",
+    "DRREDDY",
+    "ONGC"
+  ],
+  "swing_buy": [
+    "ETERNAL",
+    "NTPC",
+    "ICICIBANK",
+    "GRASIM",
+    "M&M",
+    "INDIGO",
+    "BSE",
+    "BAJFINANCE",
+    "SUNPHARMA",
+    "TECHM"
+  ],
+  "swing_sell": [
+    "TATASTEEL",
+    "TMPV",
+    "COALINDIA",
+    "ADANIENT",
+    "SHRIRAMFIN"
+  ],
+  "longterm": [
+    "APOLLOHOSP",
+    "DRREDDY",
+    "KOTAKBANK",
+    "TECHM",
+    "ADANIPORTS",
+    "BAJAJ-AUTO",
+    "ICICIBANK",
+    "GRASIM",
+    "BSE",
+    "JSWSTEEL"
+  ],
+  "cross_bullish": [
+    "MAXHEALTH",
+    "MARUTI",
+    "APOLLOHOSP",
+    "NTPC",
+    "EICHERMOT",
+    "HINDUNILVR",
+    "POWERGRID",
+    "AMBUJACEM",
+    "BAJAJFINSV",
+    "SBILIFE"
+  ],
+  "cross_bearish": [],
+  "under_500_bullish": [
+    "ETERNAL",
+    "NTPC",
+    "BEL",
+    "POWERGRID",
+    "ITC",
+    "AMBUJACEM"
+  ]
+}
