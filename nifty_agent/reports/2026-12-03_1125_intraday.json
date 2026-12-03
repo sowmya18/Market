@@ -1,0 +1,91 @@
+{
+  "session": "intraday",
+  "global_score": 0.06,
+  "global_label": "Neutral / mixed",
+  "regime": {
+    "Nifty": 25648.0,
+    "Nifty 1d %": -0.09,
+    "Trend": "Sideways",
+    "SMA50": 23868.34,
+    "SMA200": 24005.23,
+    "India VIX": 15.22,
+    "Risk": "Normal volatility",
+    "size_mult": 1.0
+  },
+  "top_global": {
+    "S&P fut": 0.05,
+    "Nikkei 225": 1.73,
+    "Hang Seng": -0.93,
+    "USD/INR": 0.3,
+    "Brent crude": -3.64,
+    "Nasdaq fut": 0.4
+  },
+  "intraday_buy": [
+    "BEL",
+    "MAXHEALTH",
+    "BSE",
+    "ETERNAL",
+    "APOLLOHOSP",
+    "DRREDDY",
+    "HINDUNILVR",
+    "LT",
+    "TATACONSUM",
+    "AXISBANK"
+  ],
+  "intraday_sell": [
+    "TITAN",
+    "TATASTEEL",
+    "ADANIENT",
+    "BAJAJ-AUTO",
+    "TMPV"
+  ],
+  "swing_buy": [
+    "M&M",
+    "BAJFINANCE",
+    "AXISBANK",
+    "EICHERMOT",
+    "SUNPHARMA",
+    "BSE",
+    "LT",
+    "APOLLOHOSP",
+    "DRREDDY",
+    "ETERNAL"
+  ],
+  "swing_sell": [
+    "TATASTEEL",
+    "TMPV",
+    "COALINDIA",
+    "TITAN",
+    "BAJAJ-AUTO"
+  ],
+  "longterm": [
+    "APOLLOHOSP",
+    "ADANIPORTS",
+    "KOTAKBANK",
+    "JSWSTEEL",
+    "ICICIBANK",
+    "DRREDDY",
+    "TECHM",
+    "BSE",
+    "GRASIM",
+    "SUNPHARMA"
+  ],
+  "cross_bullish": [
+    "MAXHEALTH",
+    "NTPC",
+    "POWERGRID",
+    "SUNPHARMA",
+    "GRASIM",
+    "AMBUJACEM",
+    "BAJAJFINSV"
+  ],
+  "cross_bearish": [
+    "TITAN"
+  ],
+  "under_500_bullish": [
+    "ETERNAL",
+    "POWERGRID",
+    "NTPC",
+    "BEL"
+  ]
+}
