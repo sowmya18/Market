@@ -1,0 +1,86 @@
+{
+  "session": "post_close",
+  "global_score": 0.81,
+  "global_label": "Strongly positive",
+  "regime": {
+    "Nifty": 25660.25,
+    "Nifty 1d %": -0.03,
+    "Trend": "Uptrend",
+    "SMA50": 24444.97,
+    "SMA200": 24011.16,
+    "India VIX": 14.16,
+    "Risk": "Normal volatility",
+    "size_mult": 1.0
+  },
+  "top_global": {
+    "S&P fut": 3.53,
+    "Nasdaq fut": 4.67,
+    "DAX": 1.5,
+    "FTSE 100": 0.96,
+    "USD/INR": 0.3,
+    "Brent crude": 1.1
+  },
+  "intraday_buy": [
+    "ETERNAL",
+    "TRENT",
+    "DRREDDY",
+    "LT",
+    "ICICIBANK",
+    "ITC",
+    "BEL",
+    "POWERGRID",
+    "CIPLA",
+    "KOTAKBANK"
+  ],
+  "intraday_sell": [
+    "AMBUJACEM",
+    "ADANIENT",
+    "RELIANCE",
+    "INFY",
+    "SHRIRAMFIN"
+  ],
+  "swing_buy": [
+    "AXISBANK",
+    "INDIGO",
+    "HDFCBANK",
+    "TATACONSUM",
+    "KOTAKBANK",
+    "DRREDDY",
+    "M&M",
+    "TECHM",
+    "ICICIBANK",
+    "LT"
+  ],
+  "swing_sell": [
+    "ONGC",
+    "JIOFIN",
+    "TATASTEEL",
+    "SHRIRAMFIN",
+    "TMPV"
+  ],
+  "longterm": [
+    "APOLLOHOSP",
+    "ICICIBANK",
+    "KOTAKBANK",
+    "ADANIPORTS",
+    "ETERNAL",
+    "BSE",
+    "JSWSTEEL",
+    "TITAN",
+    "SUNPHARMA",
+    "DRREDDY"
+  ],
+  "cross_bullish": [
+    "TITAN"
+  ],
+  "cross_bearish": [
+    "AMBUJACEM",
+    "NTPC"
+  ],
+  "under_500_bullish": [
+    "ETERNAL",
+    "BEL",
+    "POWERGRID",
+    "ITC"
+  ]
+}
