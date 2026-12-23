@@ -1,0 +1,84 @@
+{
+  "session": "intraday",
+  "global_score": 0.03,
+  "global_label": "Neutral / mixed",
+  "regime": {
+    "Nifty": 25526.0,
+    "Nifty 1d %": -0.14,
+    "Trend": "Uptrend",
+    "SMA50": 24629.09,
+    "SMA200": 24013.23,
+    "India VIX": 13.07,
+    "Risk": "Normal volatility",
+    "size_mult": 1.0
+  },
+  "top_global": {
+    "S&P fut": 0.16,
+    "Nikkei 225": -2.02,
+    "Hang Seng": 1.7,
+    "USD/INR": 0.51,
+    "Brent crude": -5.26,
+    "Nasdaq fut": 0.02
+  },
+  "intraday_buy": [
+    "CIPLA",
+    "ETERNAL",
+    "TITAN",
+    "TATACONSUM",
+    "AMBUJACEM",
+    "INDIGO",
+    "HINDUNILVR",
+    "ULTRACEMCO",
+    "DRREDDY",
+    "GRASIM"
+  ],
+  "intraday_sell": [
+    "COALINDIA",
+    "TRENT",
+    "TCS",
+    "MAXHEALTH",
+    "INFY"
+  ],
+  "swing_buy": [
+    "HDFCBANK",
+    "ETERNAL",
+    "CIPLA",
+    "BSE",
+    "BEL",
+    "ICICIBANK",
+    "LT",
+    "APOLLOHOSP",
+    "BAJFINANCE",
+    "EICHERMOT"
+  ],
+  "swing_sell": [
+    "COALINDIA",
+    "JIOFIN",
+    "SHRIRAMFIN",
+    "TMPV",
+    "ONGC"
+  ],
+  "longterm": [
+    "APOLLOHOSP",
+    "ICICIBANK",
+    "KOTAKBANK",
+    "BSE",
+    "ADANIPORTS",
+    "ETERNAL",
+    "JSWSTEEL",
+    "TITAN",
+    "SUNPHARMA",
+    "TECHM"
+  ],
+  "cross_bullish": [],
+  "cross_bearish": [
+    "RELIANCE",
+    "NTPC"
+  ],
+  "under_500_bullish": [
+    "ETERNAL",
+    "BEL",
+    "POWERGRID",
+    "ITC"
+  ]
+}
